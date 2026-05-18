@@ -1,0 +1,149 @@
+\documentclass[a4paper,13pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\geometry{margin=1in}
+\setstretch{1.2}
+
+\titlespacing*{\section}{0pt}{14pt}{10pt}
+\titlespacing*{\subsection}{0pt}{10pt}{8pt}
+
+\title{Projet de Recherche Opérationnelle}
+\author{Étudiant}
+\date{2026}
+
+\begin{document}
+
+\maketitle
+
+\tableofcontents
+\newpage
+
+% =====================================================
+\section{Introduction}
+% =====================================================
+
+La recherche opérationnelle est une discipline qui permet d’optimiser des systèmes complexes à l’aide de modèles mathématiques.
+
+Dans ce projet, nous étudions plusieurs problèmes réels :
+les files d’attente, le transport et l’optimisation linéaire.
+
+Nous utilisons Python pour modéliser et résoudre ces problèmes.
+
+\newpage
+
+% =====================================================
+\section{Méthodologie générale}
+% =====================================================
+
+Le travail suit trois étapes principales :
+
+\begin{itemize}
+\item Modélisation mathématique des problèmes
+\item Résolution analytique et numérique
+\item Interprétation des résultats
+\end{itemize}
+
+Ces étapes permettent de transformer des problèmes réels en modèles mathématiques exploitables.
+
+\newpage
+
+% =====================================================
+\section{Files d’attente (Hôpital)}
+% =====================================================
+0
+
+\subsection{Résultats}
+
+\begin{itemize}
+\item $\rho = 0.625$
+\item $L_q = 1.0417$
+\item $W_q = 0.2083$ heures (12.5 minutes)
+\item $L = 1.6667$
+\item $W = 0.3333$ heures
+\end{itemize}
+
+\subsection{Interprétation}
+
+Le système est stable car $\rho < 1$. Le temps d’attente reste acceptable pour les patients.
+
+\newpage
+
+% =====================================================
+\section{VRP - Camions d’eau}
+% =====================================================
+1
+
+\subsection{Résultats}
+
+\begin{itemize}
+\item Vehicle 0 : [0, 0]
+\item Vehicle 1 : [0, 4, 2, 3, 1, 0]
+\end{itemize}
+
+\subsection{Interprétation}
+
+L’optimisation des tournées permet de réduire les coûts de transport et le temps de livraison.
+
+\newpage
+
+% =====================================================
+\section{Transport de poisson}
+% =====================================================
+2
+
+\subsection{Résultats}
+
+\begin{itemize}
+\item Nouadhibou → Nouakchott = 30.0
+\item Client2 → Nouakchott = 220.0
+\end{itemize}
+
+\subsection{Interprétation}
+
+Le modèle permet de minimiser les coûts tout en respectant la demande.
+
+\newpage
+
+% =====================================================
+\section{Programmation linéaire}
+% =====================================================
+3
+
+\subsection{Méthode graphique}
+
+\begin{itemize}
+\item x = 20
+\item y = 60
+\item z = 2600
+\end{itemize}
+
+\subsection{Méthode du simplexe}
+4
+
+\begin{itemize}
+\item x = 20
+\item y = 60
+\item z = 3400
+\end{itemize}
+
+\subsection{Remarque}
+
+Les deux méthodes utilisent des fonctions objectifs différentes, ce qui explique les différences de résultats.
+
+\newpage
+
+% =====================================================
+\section{Conclusion}
+% =====================================================
+
+Ce projet a permis d’appliquer la recherche opérationnelle à des problèmes réels de transport, de files d’attente et d’optimisation.
+
+Les résultats montrent l’efficacité des modèles mathématiques dans la prise de décision.
+
+\end{document}
